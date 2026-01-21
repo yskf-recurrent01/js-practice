@@ -1,14 +1,14 @@
 // 練習問題 01: 変数と演算子 (解答)
 
-// 1. 変数 `height` に 1.7 を代入してください (身長m)
-let height = 1.7;
+// 1. 変数 `total` に 5000 を代入してください (合計金額)
+let total = 5000;
 
-// 2. 変数 `weight` に 60 を代入してください (体重kg)
-let weight = 60;
+// 2. 変数 `count` に 4 を代入してください (人数)
+let count = 4;
 
-// 3. 定数 `bmi` にBMIの計算結果を代入してください
-// 計算式: 体重 / (身長 * 身長)
-const bmi = weight / (height * height);
+// 3. 定数 `amountPerPerson` に一人当たりの金額を計算して代入してください
+// 計算式: 合計金額 / 人数
+const amountPerPerson = total / count;
 
-// 4. コンソールに "あなたのBMIは ○○ です" と表示してください (文字列連結を使用)
-console.log("あなたのBMIは " + bmi + " です");
+// 4. コンソールに "一人当たり ○○ 円です" と表示してください (文字列連結を使用)
+console.log("一人当たり " + amountPerPerson + " 円です");
