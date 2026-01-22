@@ -1,6 +1,6 @@
 // 練習問題 07: イベントハンドル (解答)
 
-// 1. HTMLから id="btn" の要素(検索ボタン)を取得定数 btn に代入してください
+// 1. HTMLから id="btn" の要素(カウントアップボタン)を取得し定数 btn に代入してください
 const btn = document.getElementById('btn');
 
 // 2. HTMLから id="count-text" の要素(回数表示)を取得し定数 countText に代入してください
